@@ -35,7 +35,7 @@ Below are some of the major features of this plugin.
 1. Clone this git repository and change to the project directory
 
 ```bash
-git clone https://github.com/aztemi/wc-solana-pay.git
+git clone https://github.com/devnova777/wc-solana-pay.git
 cd wc-solana-pay
 ```
 
